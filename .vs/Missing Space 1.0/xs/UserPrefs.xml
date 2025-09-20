@@ -1,0 +1,25 @@
+﻿<Properties StartupConfiguration="{4182748D-0924-2DAD-C4E1-9D1503617710}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/C# Scripts/Player.cs">
+    <Files>
+      <File FileName="Assets/C# Scripts/Player.cs" Line="63" Column="9" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Missing Space 1.0" expanded="True">
+            <Node name="Assets" expanded="True" selected="True">
+              <Node name="C# Scripts" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="a83960bb-ca8d-4bff-8bfa-953305131cad" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

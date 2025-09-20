@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4835347651795360154
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1718549211582025331}
+  - component: {fileID: -5442856730524477786}
+  - component: {fileID: 6776873984514388641}
+  m_Layer: 0
+  m_Name: Controller
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1718549211582025331
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4835347651795360154}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-5442856730524477786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4835347651795360154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0e8e3deb18b7124982c37be53efa1dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  time: 0
+  score: 0
+  maxScore: 10
+  scoreText: {fileID: 0}
+  timeText: {fileID: 0}
+  panel: {fileID: 0}
+  canvas: {fileID: 0}
+  scoreTextPrefab: {fileID: 3004633460934661101, guid: 77a5fbfd3d932c848b21af9a94068cd6, type: 3}
+  timeTextPrefab: {fileID: 2599468429949133708, guid: 4a8994750451cc046bb25df4a9e02e24, type: 3}
+  cameraTransform: {fileID: 0}
+  destroyOnPanel: []
+--- !u!114 &6776873984514388641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4835347651795360154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0e8e3deb18b7124982c37be53efa1dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  time: 0
+  score: 0
+  maxScore: 0
+  scoreText: {fileID: 0}
+  timeText: {fileID: 0}
+  panel: {fileID: 0}
+  canvas: {fileID: 0}
+  scoreTextPrefab: {fileID: 0}
+  timeTextPrefab: {fileID: 0}
+  cameraTransform: {fileID: 0}
+  destroyOnPanel: []

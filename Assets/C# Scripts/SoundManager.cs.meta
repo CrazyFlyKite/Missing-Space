@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 12d74ea051f0c41d28ba6e13f8e7f7ee
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - toggle: {instanceID: 0}
+  - buttonImage: {instanceID: 0}
+  - musicMixer: {fileID: 799848953463004051, guid: 1d43a9c6928674e51b9290a4a10ad70e, type: 2}
+  - masterMixer: {fileID: 24300002, guid: 1d43a9c6928674e51b9290a4a10ad70e, type: 2}
+  - on: {fileID: 21300000, guid: 0e6134b79fa20034d907eb383d72b310, type: 3}
+  - off: {fileID: 21300000, guid: 3f8dae92ad74ca9498812670e7d0f4e6, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
